@@ -44,4 +44,4 @@ Kategoria
 
 Dodawanie nowych rekordów
 Usuwanie rekordów
-Projekt będę wykonywał wraz z Konradem Czuchrą
+Projekt będę wykonywał wraz z Kacprem Torbą
